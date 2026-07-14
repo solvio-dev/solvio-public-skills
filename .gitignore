@@ -1,0 +1,6 @@
+# レビュー作業中の中間ファイル
+review-target.md
+claims.md
+codex-findings.md
+*.tmp
+.DS_Store
