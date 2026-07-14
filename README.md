@@ -26,8 +26,6 @@ cp -r solvio-public-skills/skills/<skill-name> ~/.claude/skills/
 solvio-public-skills/
 ├── README.md
 ├── LICENSE
-├── SECURITY.md
-├── CONTRIBUTING.md
 └── skills/
     ├── aws-cost-report/
     │   ├── SKILL.md
@@ -39,6 +37,16 @@ solvio-public-skills/
         ├── references/
         └── scripts/
 ```
+
+## メンテナンス方針
+
+このリポジトリは Solvio のメンバーがメンテナンスしています。**外部からの Pull Request は受け付けていません**（マージされません）。不具合の報告や機密情報の混入の指摘は Issue でお知らせください。
+
+各スキルのセキュリティ上の注意（外部サービスへのデータ送信、AWS権限の分離設計など）は、各スキルの README に記載しています。
+
+## 免責事項
+
+各スキルは実際の業務で使用しているものを汎用化して公開していますが、無保証で提供されます。特に aws-cost-report のセットアップや doc-review の外部サービス送信については、必ずご自身の環境・組織のポリシーで検証のうえ利用してください。
 
 ## ライセンス
 
